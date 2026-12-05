@@ -1,6 +1,6 @@
 [
   {
     "name": "Corosync QNetD",
-    "url": "https://git.hedinsej.ru/vsvegner/ha-corosync-qnetd/tree/main/corosync-qnetd"
+    "url": "https://github.com/Rid-lin/ha-corosync-qnetd/tree/main/corosync-qnetd"
   }
 ]

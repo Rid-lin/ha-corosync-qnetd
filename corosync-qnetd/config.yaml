@@ -2,7 +2,7 @@ name: Corosync QNetD
 version: "1.0.0"
 slug: corosync-qnetd
 description: Corosync QDevice Net daemon (qnetd) as an external quorum arbiter for Proxmox VE two-node clusters
-url: https://git.hedinsej.ru/vsvegner/ha-corosync-qnetd
+url: https://github.com/Rid-lin/ha-corosync-qnetd
 arch:
   - amd64
   - aarch64
