@@ -19,8 +19,6 @@ ports:
   5403/tcp: 5403
 ports_description:
   5403/tcp: Corosync QNetD TLS listener used by corosync-qdevice clients (pvecm qdevice setup)
-map:
-  - share: rw
 options:
   port: 5403
   verbose_debug: false
