@@ -37,8 +37,7 @@ Full documentation (English): [corosync-qnetd/DOCS.md](corosync-qnetd/DOCS.md)
 ## Installation
 
 1. In Home Assistant: **Settings → Add-ons → Add-on Store → ⋮ → Repositories**.
-2. Add this repository URL: `https://github.com/YOUR_USERNAME/ha-corosync-qnetd`
-   (replace `YOUR_USERNAME` after you push the repo, or with your actual URL).
+2. Add this repository URL: `https://git.hedinsej.ru/vsvegner/ha-corosync-qnetd`
 3. Find **Corosync QNetD** in the store and click **Install**.
 4. Start the add-on. On the first start it generates the QNetd CA and prints
    the CA fingerprint into the add-on log.
