@@ -1,0 +1,32 @@
+name: Corosync QNetD
+version: "1.0.0"
+slug: corosync-qnetd
+description: Corosync QDevice Net daemon (qnetd) as an external quorum arbiter for Proxmox VE two-node clusters
+url: https://git.hedinsej.ru/vsvegner/ha-corosync-qnetd
+arch:
+  - amd64
+  - aarch64
+  - armv7
+  - armhf
+  - i386
+startup: services
+boot: auto
+init: false
+hassio_api: false
+homeassistant_api: false
+host_network: false
+ports:
+  5403/tcp: 5403
+ports_description:
+  5403/tcp: Corosync QNetD TLS listener used by corosync-qdevice clients (pvecm qdevice setup)
+map:
+  - share: rw
+options:
+  port: 5403
+  verbose_debug: false
+schema:
+  port: port
+  verbose_debug: bool
+build:
+  dockerfile: Dockerfile
+  context: .
