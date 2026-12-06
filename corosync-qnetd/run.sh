@@ -5,8 +5,8 @@ set -eu
 DATA_DIR="/data/qnetd"
 QNETD_DIR="/etc/corosync/qnetd"
 
-# Exchange directory: the add-on maps the Home Assistant "config" folder at /config
-EXCHANGE_DIR="/config/qnetd"
+# Exchange directory: the add-on has writable access to /ssl for certificates
+EXCHANGE_DIR="/ssl/qnetd"
 REQ_DIR="${EXCHANGE_DIR}/requests"
 SIGNED_DIR="${EXCHANGE_DIR}/signed"
 
@@ -50,9 +50,9 @@ CA_FILE="${DATA_DIR}/nssdb/qnetd-cacert.crt"
 
 # ------------------------------------------------------------------
 # Prepare the certificate exchange directory:
-#   /config/qnetd/requests/*.crq    -> drop certificate requests here
-#   /config/qnetd/signed/           -> signed certificates are written here
-#   /config/qnetd/qnetd-cacert.crt  -> QNetd CA (also printed to the log)
+#   /ssl/qnetd/requests/*.crq    -> drop certificate requests here
+#   /ssl/qnetd/signed/           -> signed certificates are written here
+#   /ssl/qnetd/qnetd-cacert.crt  -> QNetd CA (also printed to the log)
 # ------------------------------------------------------------------
 mkdir -p "${REQ_DIR}" "${SIGNED_DIR}"
 
